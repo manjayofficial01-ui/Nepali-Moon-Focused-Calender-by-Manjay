@@ -1,6 +1,6 @@
 # नेपाली पञ्चाङ्ग पात्रो · Nepali Moon-Focused Calendar
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Author: Manjay Dongol](https://img.shields.io/badge/Author-Manjay%20Dongol%20(vibeCoder)-gold.svg)](#-build-info)
 [![Live on Vercel](https://img.shields.io/badge/Live-Vercel-black.svg)](https://nepali-moon-focused-calender-by-manjay-vibe-coder17.vercel.app)
 
@@ -43,7 +43,7 @@ A single-file, zero-build **Nepali lunar calendar (पात्रो)** web app
 |---|---|
 | **Author / vibeCoder** | Manjay Dongol |
 | **GitHub** | [manjayofficial01-ui/Nepali-Moon-Focused-Calender-by-Manjay](https://github.com/manjayofficial01-ui/Nepali-Moon-Focused-Calender-by-Manjay) |
-| **License** | MIT — free to use, modify and redistribute with attribution (see [LICENSE](LICENSE)) |
+| **License** | MITNC-1.0 — free to use, modify and redistribute with attribution (see [LICENSE](LICENSE)) |
 
 ## 🙏 Credits
 
